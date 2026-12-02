@@ -1,0 +1,6 @@
+{
+  "name": "PulseBridge Solutions",
+  "description": "Unified messaging and cloud workspace portal featuring time-synced authentication, Bulk SMS & RCS campaigns, WhatsApp Business tools, and project tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

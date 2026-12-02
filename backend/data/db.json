@@ -1,0 +1,623 @@
+{
+  "users": [
+    {
+      "id": "usr-super-01",
+      "username": "superadmin",
+      "fullName": "Vikramaditya Rao",
+      "email": "superadmin@website.com",
+      "mobile": "+91 98200 10001",
+      "validTill": "31 Dec 2030",
+      "companyName": "PulseBridge",
+      "contactNo": "+91 98200 10001",
+      "address": "HQ Cloud Operations Center",
+      "gstNo": "07AAACP1234A1Z9",
+      "role": "SuperAdmin",
+      "loginType": "Both",
+      "status": "Active",
+      "parentUserId": null,
+      "permissions": [
+        "dashboard",
+        "compose_sms",
+        "rcs",
+        "clicker",
+        "reports",
+        "manage_groups",
+        "manage_dlt",
+        "developer_api",
+        "whatsapp",
+        "cloud_projects",
+        "brand_settings"
+      ],
+      "smsCredits": 9999998,
+      "lastLoginAt": "2026-11-21T05:45:17.823Z",
+      "lastLogoutAt": "2026-11-21T04:44:58.986Z",
+      "totalSessionSeconds": 3600,
+      "passwordHash": "f73c44545ccbe112060c960da392cb78:54dad7a7725759d5f7e0293aebdf4dc9827c6d0b252f64dd5e2899ae84381d707b20d5eb0acd1e9c1195964091d5d6467d8546fc5c234d8bc706035262f0cae1",
+      "createdAt": "2026-10-10T13:44:58.986Z"
+    },
+    {
+      "id": "usr-demo-01",
+      "username": "demo",
+      "fullName": "Aarav Sharma",
+      "email": "aarav@pulsebridge.io",
+      "mobile": "9313370539",
+      "validTill": "10 Oct 2027",
+      "companyName": "Finlebiz Cloud Pvt Ltd",
+      "contactNo": "9313370539",
+      "address": "Cyber Hub, Gurugram",
+      "gstNo": "06AAACF4321K1Z2",
+      "role": "Admin",
+      "loginType": "UserPortal",
+      "status": "Active",
+      "parentUserId": "usr-super-01",
+      "permissions": [
+        "dashboard",
+        "compose_sms",
+        "rcs",
+        "clicker",
+        "reports",
+        "manage_groups",
+        "manage_dlt",
+        "developer_api",
+        "whatsapp",
+        "cloud_projects",
+        "brand_settings"
+      ],
+      "smsCredits": 1574779,
+      "lastLoginAt": "2026-11-30T07:06:47.416Z",
+      "lastLogoutAt": "2026-11-21T02:44:58.986Z",
+      "totalSessionSeconds": 4210,
+      "passwordHash": "4d41c749bb9423ab922b31337912fe26:c0b58e69c2d5f9254872c4978fb86a1aaeafeb44b7b00c638d7f6a3b40f0ca00b92a709f73192ef7d812386e2218af60e27340a3981baf82e8998cd0e55adc6a",
+      "createdAt": "2026-10-22T05:44:58.986Z"
+    },
+    {
+      "id": "usr-sub-01",
+      "username": "ops.riya",
+      "fullName": "Riya Kapoor",
+      "email": "riya.ops@websitename.com",
+      "mobile": "+91 98204 51120",
+      "validTill": "15 Aug 2027",
+      "companyName": "Finlebiz Cloud Pvt Ltd",
+      "contactNo": "+91 98204 51120",
+      "address": "Mumbai Operations Desk",
+      "gstNo": "N/A",
+      "role": "SubUser",
+      "loginType": "UserPortal",
+      "status": "Active",
+      "parentUserId": "usr-demo-01",
+      "permissions": [
+        "dashboard",
+        "compose_sms",
+        "reports",
+        "manage_groups"
+      ],
+      "smsCredits": 125000,
+      "lastLoginAt": "2026-11-20T23:44:58.986Z",
+      "lastLogoutAt": "2026-11-21T00:44:58.986Z",
+      "totalSessionSeconds": 2840,
+      "passwordHash": "2e8b2f7b81222f2912d94bb6c1d77948:01cc5b13beb1049bf025367542cfe4c4368d4fb4dbfd9c78521ea5ddf2dc321b0214263cbf6344b1daf0548baf3f6762844e29b68fecd8dc079e4c6a8272c80e",
+      "createdAt": "2026-11-11T05:44:58.986Z"
+    }
+  ],
+  "sessionLogs": [
+    {
+      "id": "ses-b0b7adf9",
+      "userId": "usr-demo-01",
+      "username": "demo",
+      "fullName": "Aarav Sharma",
+      "role": "Admin",
+      "portalType": "www",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "loginAt": "2026-11-30T07:06:47.416Z",
+      "lastActiveAt": "2026-11-30T07:06:47.416Z",
+      "logoutAt": null,
+      "durationSeconds": 0,
+      "status": "Active"
+    },
+    {
+      "id": "ses-7c9c3b4f",
+      "userId": "usr-demo-01",
+      "username": "demo",
+      "fullName": "Aarav Sharma",
+      "role": "Admin",
+      "portalType": "www",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "loginAt": "2026-11-21T05:45:40.476Z",
+      "lastActiveAt": "2026-11-23T05:50:39.325Z",
+      "logoutAt": null,
+      "durationSeconds": 173098,
+      "status": "Active"
+    },
+    {
+      "id": "ses-cbaf9fde",
+      "userId": "usr-super-01",
+      "username": "superadmin",
+      "fullName": "Vikramaditya Rao",
+      "role": "SuperAdmin",
+      "portalType": "admin",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "loginAt": "2026-11-21T05:45:17.823Z",
+      "lastActiveAt": "2026-11-23T05:50:38.348Z",
+      "logoutAt": null,
+      "durationSeconds": 173120,
+      "status": "Active"
+    },
+    {
+      "id": "ses-seed-01",
+      "userId": "usr-super-01",
+      "username": "superadmin",
+      "fullName": "Vikramaditya Rao",
+      "role": "SuperAdmin",
+      "portalType": "admin",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Chrome / Windows 11",
+      "loginAt": "2026-11-21T03:44:58.986Z",
+      "lastActiveAt": "2026-11-21T04:44:58.986Z",
+      "logoutAt": "2026-11-21T04:44:58.986Z",
+      "durationSeconds": 3600,
+      "status": "LoggedOut"
+    },
+    {
+      "id": "ses-seed-02",
+      "userId": "usr-demo-01",
+      "username": "demo",
+      "fullName": "Aarav Sharma",
+      "role": "Admin",
+      "portalType": "www",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Edge / Windows 11",
+      "loginAt": "2026-11-21T01:44:58.986Z",
+      "lastActiveAt": "2026-11-21T02:44:58.986Z",
+      "logoutAt": "2026-11-21T02:44:58.986Z",
+      "durationSeconds": 4210,
+      "status": "LoggedOut"
+    },
+    {
+      "id": "ses-seed-03",
+      "userId": "usr-sub-01",
+      "username": "ops.riya",
+      "fullName": "Riya Kapoor",
+      "role": "SubUser",
+      "portalType": "www",
+      "ipAddress": "192.168.1.24",
+      "userAgent": "Safari / macOS",
+      "loginAt": "2026-11-20T23:44:58.986Z",
+      "lastActiveAt": "2026-11-21T00:44:58.986Z",
+      "logoutAt": "2026-11-21T00:44:58.986Z",
+      "durationSeconds": 2840,
+      "status": "LoggedOut"
+    }
+  ],
+  "brandConfig": {
+    "companyName": "PulseBridge",
+    "subtitle": "CLOUD SOLUTIONS",
+    "headline": "Empowering Communication.",
+    "services": [
+      {
+        "id": "srv-sms",
+        "label": "Bulk SMS & RCS",
+        "icon": "sms"
+      },
+      {
+        "id": "srv-wa",
+        "label": "WhatsApp Business",
+        "icon": "whatsapp"
+      },
+      {
+        "id": "srv-cloud",
+        "label": "Web & Cloud Solutions",
+        "icon": "cloud"
+      }
+    ],
+    "clientsCount": "2000+",
+    "projectsCount": "5000+"
+  },
+  "noticeBoard": {
+    "title": "DLT Template Mapping – Important Update",
+    "summary": "All SMS templates must now be mapped with their respective Header (Sender) and Category (Implicit or Explicit).",
+    "importantBullets": [
+      "Please map all existing templates immediately.",
+      "Unmapped templates will not appear in the template selection box during SMS composition.",
+      "Explicit templates cannot be used for sending SMS between 10:00 AM and 09:00 PM."
+    ],
+    "steps": [
+      "Go to Manage Template.",
+      "Click Edit on the required template.",
+      "Select the appropriate SENDER (Header).",
+      "Select the applicable Category – Implicit or Explicit.",
+      "Click Save."
+    ],
+    "closingNote": "Please complete the mapping of all templates at the earliest to avoid any issues while composing or sending SMS.",
+    "updatedAt": "2026-11-20T17:44:58.986Z"
+  },
+  "smsCampaigns": [
+    {
+      "id": "sms-abd616",
+      "title": "JSON API Batch (1 message)",
+      "mode": "API",
+      "channel": "SMS",
+      "senderId": "PLSBRG",
+      "recipientCount": 1,
+      "deliveredCount": 1,
+      "failedCount": 0,
+      "pendingCount": 0,
+      "message": "Test API dispatch from PulseBridge portal.",
+      "status": "Delivered",
+      "deliveryRate": 100,
+      "createdAt": "2026-11-21T05:46:39.236Z",
+      "createdBy": "CRM JSON Webhook Key"
+    },
+    {
+      "id": "sms-101",
+      "title": "Transactional Alerts — FUNDBL",
+      "mode": "API",
+      "channel": "SMS",
+      "senderId": "FUNDBL",
+      "recipientCount": 293717,
+      "deliveredCount": 258189,
+      "failedCount": 35525,
+      "pendingCount": 3,
+      "message": "Your loan disbursement reference {{ref}} has been processed.",
+      "status": "Delivered",
+      "deliveryRate": 87.9,
+      "createdAt": "2026-11-21T04:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "sms-102",
+      "title": "Payment Reminders — PSPAND",
+      "mode": "Bulk",
+      "channel": "SMS",
+      "senderId": "PSPAND",
+      "recipientCount": 189513,
+      "deliveredCount": 167823,
+      "failedCount": 21688,
+      "pendingCount": 2,
+      "message": "Reminder: Your scheduled EMI is due tomorrow.",
+      "status": "Delivered",
+      "deliveryRate": 88.6,
+      "createdAt": "2026-11-21T03:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "sms-103",
+      "title": "OTP Security Batch — RPRFTR",
+      "mode": "API",
+      "channel": "SMS",
+      "senderId": "RPRFTR",
+      "recipientCount": 14578,
+      "deliveredCount": 10306,
+      "failedCount": 4195,
+      "pendingCount": 77,
+      "message": "Your one-time verification code is {{code}}.",
+      "status": "Delivered",
+      "deliveryRate": 70.7,
+      "createdAt": "2026-11-21T02:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "sms-104",
+      "title": "Customized Notice — SWSTLN",
+      "mode": "Customized",
+      "channel": "SMS",
+      "senderId": "SWSTLN",
+      "recipientCount": 12111,
+      "deliveredCount": 2311,
+      "failedCount": 9796,
+      "pendingCount": 4,
+      "message": "Hi {{name}}, your statement {{code}} is ready.",
+      "status": "Delivered",
+      "deliveryRate": 19.1,
+      "createdAt": "2026-11-21T01:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "sms-105",
+      "title": "Verification Route — ZAYLON",
+      "mode": "Bulk",
+      "channel": "SMS",
+      "senderId": "ZAYLON",
+      "recipientCount": 7633,
+      "deliveredCount": 0,
+      "failedCount": 7633,
+      "pendingCount": 0,
+      "message": "Account update alert for {{name}}.",
+      "status": "Failed",
+      "deliveryRate": 0,
+      "createdAt": "2026-11-21T00:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "sms-106",
+      "title": "Salary Credit Alert — FLSLRY",
+      "mode": "Compose",
+      "channel": "SMS",
+      "senderId": "FLSLRY",
+      "recipientCount": 1232,
+      "deliveredCount": 1114,
+      "failedCount": 99,
+      "pendingCount": 19,
+      "message": "Your salary payout has been initiated.",
+      "status": "Delivered",
+      "deliveryRate": 90.4,
+      "createdAt": "2026-11-20T23:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "sms-107",
+      "title": "Instant Disbursement — SLRYVB",
+      "mode": "Compose",
+      "channel": "SMS",
+      "senderId": "SLRYVB",
+      "recipientCount": 239,
+      "deliveredCount": 223,
+      "failedCount": 16,
+      "pendingCount": 0,
+      "message": "Transfer of INR {{amount}} completed.",
+      "status": "Delivered",
+      "deliveryRate": 93.3,
+      "createdAt": "2026-11-20T22:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "sms-108",
+      "title": "Quick OTP — TEZRUP",
+      "mode": "API",
+      "channel": "SMS",
+      "senderId": "TEZRUP",
+      "recipientCount": 156,
+      "deliveredCount": 141,
+      "failedCount": 15,
+      "pendingCount": 0,
+      "message": "Your OTP is {{code}}. Valid for 5 minutes.",
+      "status": "Delivered",
+      "deliveryRate": 90.4,
+      "createdAt": "2026-11-20T21:44:58.986Z",
+      "createdBy": "demo"
+    }
+  ],
+  "contactGroups": [
+    {
+      "id": "grp-01",
+      "name": "Enterprise Billing Contacts",
+      "description": "Finance & invoice notification recipients",
+      "contacts": [
+        {
+          "name": "Riya Kapoor",
+          "phone": "+919820451120"
+        },
+        {
+          "name": "Vikram Nair",
+          "phone": "+919910274410"
+        },
+        {
+          "name": "Meera Joshi",
+          "phone": "+919811409821"
+        }
+      ],
+      "createdAt": "2026-11-16T05:44:58.986Z"
+    },
+    {
+      "id": "grp-02",
+      "name": "VIP Retail Subscribers",
+      "description": "Opted-in promotional & RCS campaign audience",
+      "contacts": [
+        {
+          "name": "Kabir Mehta",
+          "phone": "+919765432109"
+        },
+        {
+          "name": "Ananya Verma",
+          "phone": "+919833210455"
+        }
+      ],
+      "createdAt": "2026-11-18T05:44:58.986Z"
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent-fbd2b5",
+      "entityName": "EMPL",
+      "entityId": "1301111u28987622",
+      "tmAggregator": "N/A",
+      "tmDelivery": "140200000057",
+      "createdAt": "2026-11-21T05:51:56.470Z"
+    },
+    {
+      "id": "ent-01",
+      "entityName": "NFPL",
+      "entityId": "1201159842310286",
+      "tmAggregator": "N/A",
+      "tmDelivery": "140200000057",
+      "createdAt": "2026-10-31T09:44:58.986Z"
+    }
+  ],
+  "blacklist": [
+    {
+      "id": "blk-01",
+      "phone": "+919800011223",
+      "reason": "User opted out via STOP keyword",
+      "createdAt": "2026-11-19T13:44:58.986Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl-01",
+      "templateName": "Loan Approval Update",
+      "dltTemplateId": "1707169284102938471",
+      "senderId": "FUNDBL",
+      "category": "Implicit",
+      "content": "Dear {#var#}, your loan application {#var#} is approved.",
+      "createdAt": "2026-11-12T21:44:58.986Z"
+    },
+    {
+      "id": "tpl-02",
+      "templateName": "Verification OTP",
+      "dltTemplateId": "1707169284102991204",
+      "senderId": "RPRFTR",
+      "category": "Implicit",
+      "content": "Your one-time verification code is {#var#}. Valid for 5 minutes.",
+      "createdAt": "2026-11-13T17:44:58.986Z"
+    }
+  ],
+  "senderIds": [
+    {
+      "id": "sid-01",
+      "senderId": "FUNDBL",
+      "entityId": "1201159842310286",
+      "category": "Transactional",
+      "purpose": "Loan disbursement & account alerts",
+      "status": "Approved",
+      "createdAt": "2026-11-08T17:44:58.986Z"
+    },
+    {
+      "id": "sid-02",
+      "senderId": "PSPAND",
+      "entityId": "1201159842310286",
+      "category": "Service",
+      "purpose": "Payment reminders & updates",
+      "status": "Approved",
+      "createdAt": "2026-11-11T05:44:58.986Z"
+    },
+    {
+      "id": "sid-03",
+      "senderId": "RPRFTR",
+      "entityId": "1201159842310286",
+      "category": "Transactional",
+      "purpose": "2FA & login verification codes",
+      "status": "Approved",
+      "createdAt": "2026-11-12T21:44:58.986Z"
+    },
+    {
+      "id": "sid-04",
+      "senderId": "PLSBRG",
+      "entityId": "1201159842310286",
+      "category": "Service",
+      "purpose": "General platform notifications",
+      "status": "Approved",
+      "createdAt": "2026-11-14T23:44:58.986Z"
+    }
+  ],
+  "clickerLinks": [
+    {
+      "id": "clk-01",
+      "title": "Invoice Portal Shortlink",
+      "shortCode": "pb.io/inv24",
+      "targetUrl": "https://portal.pulsebridge.io/billing/renew",
+      "clicks": 4218,
+      "uniqueClicks": 3690,
+      "createdAt": "2026-11-19T05:44:58.986Z"
+    },
+    {
+      "id": "clk-02",
+      "title": "WhatsApp Onboarding Guide",
+      "shortCode": "pb.io/wa-start",
+      "targetUrl": "https://docs.pulsebridge.io/whatsapp-setup",
+      "clicks": 1894,
+      "uniqueClicks": 1520,
+      "createdAt": "2026-11-20T05:44:58.986Z"
+    }
+  ],
+  "apiKeys": [
+    {
+      "id": "key-01",
+      "label": "Primary Account API Key",
+      "key": "pb_live_http_9f8a21c4e7b03d12",
+      "type": "HTTP",
+      "requestsCount": 12490,
+      "lastUsedAt": "2026-11-21T04:44:58.986Z",
+      "createdAt": "2026-11-04T13:44:58.986Z"
+    },
+    {
+      "id": "key-02",
+      "label": "CRM JSON Webhook Key",
+      "key": "pb_live_json_4c19e882a0f7b319",
+      "type": "JSON",
+      "requestsCount": 3821,
+      "lastUsedAt": "2026-11-21T05:46:39.236Z",
+      "createdAt": "2026-11-12T21:44:58.986Z"
+    },
+    {
+      "id": "key-03",
+      "label": "WooCommerce WordPress Site",
+      "key": "pb_wp_plugin_7d33b19c55e2a801",
+      "type": "WordPress",
+      "requestsCount": 642,
+      "lastUsedAt": "2026-11-20T23:44:58.986Z",
+      "createdAt": "2026-11-17T11:44:58.986Z"
+    }
+  ],
+  "twoFactorLogs": [
+    {
+      "id": "2fa-01",
+      "phone": "+91 98204 51120",
+      "code": "849201",
+      "channel": "SMS",
+      "status": "Verified",
+      "createdAt": "2026-11-21T04:44:58.986Z"
+    },
+    {
+      "id": "2fa-02",
+      "phone": "+1 415 890 3318",
+      "code": "310945",
+      "channel": "SMS",
+      "status": "Pending",
+      "createdAt": "2026-11-21T05:14:58.986Z"
+    }
+  ],
+  "wordpressConfig": {
+    "siteUrl": "https://shop.pulsebridge.io",
+    "defaultSenderId": "FUNDBL",
+    "notifyOnOrder": true,
+    "notifyOnSignup": true,
+    "otpCheckout": false,
+    "updatedAt": "2026-11-20T05:44:58.986Z"
+  },
+  "whatsappMessages": [
+    {
+      "id": "wa-201",
+      "templateName": "order_dispatch_update",
+      "recipientPhone": "+91 98204 51120",
+      "category": "Utility",
+      "body": "Hi Riya, your Cloud Relay setup #CR-8412 is live and verified.",
+      "status": "Read",
+      "sentAt": "2026-11-21T04:44:58.986Z",
+      "createdBy": "demo"
+    },
+    {
+      "id": "wa-202",
+      "templateName": "login_security_otp",
+      "recipientPhone": "+1 415 890 3318",
+      "category": "OTP",
+      "body": "Security code 619042 requested for your PulseBridge workspace login.",
+      "status": "Delivered",
+      "sentAt": "2026-11-21T02:44:58.986Z",
+      "createdBy": "demo"
+    }
+  ],
+  "cloudProjects": [
+    {
+      "id": "prj-301",
+      "name": "Multi-Region SMS Failover Gateway",
+      "clientName": "FinCore Payments",
+      "stack": "Node.js · Redis · Kubernetes",
+      "environment": "Production",
+      "progress": 100,
+      "updatedAt": "2026-11-21T01:44:58.986Z",
+      "owner": "demo"
+    },
+    {
+      "id": "prj-302",
+      "name": "WhatsApp Commerce Bot & CRM Sync",
+      "clientName": "Verve Retail Group",
+      "stack": "TypeScript · Express · Webhooks",
+      "environment": "Staging",
+      "progress": 78,
+      "updatedAt": "2026-11-20T22:44:58.986Z",
+      "owner": "demo"
+    }
+  ]
+}
